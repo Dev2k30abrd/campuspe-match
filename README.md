@@ -1,3 +1,4 @@
+live demo- https://campuspe-match-treetg3kmcqgennpgyup2q.streamlit.app/
 # Candidate-Job Suitability Matcher (CampusPe AI/ML assignment)
 
 Scores how well a resume fits a job description (0-100), classifies it **Suitable / Partially Suitable / Unsuitable**, lists matched skills and missing mandatory requirements, assesses experience and qualification, and explains the result.
