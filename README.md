@@ -57,6 +57,3 @@ Robustness (`reports/stress_results.json`): case/whitespace invariance 0.0 score
 3. Parsing is rule-based and tuned on generated styles; flattened text (no line breaks) doubles error; lexicon has ~175 skills; OCR/scanned PDFs are unsupported.
 4. No demographic attributes are used, but bias cannot be audited with synthetic data.
 Predictions are decision *support*, not an automated hiring decision.
-
-## AI usage disclosure
-Claude (Anthropic) was used to design and write the code, dataset generator and documentation under my direction. All numbers in the reports are produced by the included scripts; I validated behaviour with the test suite, the leakage/permutation checks and the hand-written gold cases. I should be able to explain and modify every component in the technical interview.
