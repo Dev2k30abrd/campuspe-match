@@ -1,0 +1,13 @@
+Aarav Sharma
+aarav.sharma@mail.com | +91 9876543210
+Summary: Data Scientist with 3+ years of experience in predictive modelling.
+Skills: Python, SQL, Pandas, NumPy, Scikit-learn, Statistics, Data Visualization, Docker, Git
+Experience
+Data Scientist at Medhavi Analytics, Jan 2023 - Present
+- Built churn prediction models using Python, Scikit-learn and Pandas, improving retention targeting by 12%
+- Designed A/B tests and statistical analysis to evaluate pricing experiments
+- Wrote SQL pipelines and Tableau dashboards for weekly KPI reporting
+Data Analyst at Orion Retail, Jul 2021 - Dec 2022
+- Automated reports with Python and SQL
+Education
+B.Tech in Computer Science, NIT Raipur, 2017 - 2021

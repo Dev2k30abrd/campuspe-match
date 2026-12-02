@@ -1,0 +1,12 @@
+Data Scientist - Nexa Labs
+About the role: We are hiring a Data Scientist to build ML products for our retail clients.
+Responsibilities:
+- Build and deploy predictive models
+- Partner with product and engineering teams
+Requirements:
+- 2-4 years of experience in data science
+- Strong hands-on experience with Python, SQL, Pandas and Scikit-learn
+- Solid understanding of statistics and machine learning
+- Bachelor's degree in Computer Science, Statistics or related field
+Nice to have:
+- Docker, AWS, Spark

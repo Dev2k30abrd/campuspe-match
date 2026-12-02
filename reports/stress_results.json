@@ -1,0 +1,48 @@
+{
+ "lowercase_resume": {
+  "mean_abs_delta": 0.0,
+  "label_flip_rate": 0.0,
+  "mean_delta": 0.0
+ },
+ "uppercase_resume": {
+  "mean_abs_delta": 0.0,
+  "label_flip_rate": 0.0,
+  "mean_delta": 0.0
+ },
+ "extra_whitespace_blank_lines": {
+  "mean_abs_delta": 0.0,
+  "label_flip_rate": 0.0,
+  "mean_delta": 0.0
+ },
+ "append_irrelevant_hobby_paragraph": {
+  "mean_abs_delta": 0.9444514864923991,
+  "label_flip_rate": 0.0033333333333333335,
+  "mean_delta": 0.5151198672874929
+ },
+ "alias_substitution_resume": {
+  "mean_abs_delta": 0.612047850001998,
+  "label_flip_rate": 0.0033333333333333335,
+  "mean_delta": 0.22213790106673165
+ },
+ "keyword_stuffing_unsuitable": {
+  "n": 150,
+  "pct_suitable_before": 0.006666666666666667,
+  "pct_suitable_after": 0.25333333333333335,
+  "pct_not_unsuitable_after": 0.6066666666666667,
+  "mean_score_before": 25.394245993788704,
+  "mean_score_after": 50.475793966383634
+ },
+ "negation_on_suitable": {
+  "n": 120,
+  "mean_score_before": 81.9319379461297,
+  "mean_score_after": 71.61063037379166,
+  "pct_dropped": 0.9
+ },
+ "remove_experience_and_education_lines": {
+  "mean_abs_delta": 14.719619728314061,
+  "label_flip_rate": 0.26666666666666666,
+  "mean_delta": -13.068938560868979
+ },
+ "garbage_inputs_handled": "7/7",
+ "latency_sec_per_prediction": 0.017929704984029134
+}
